@@ -52,4 +52,8 @@ jobs:
       - name: Show Python version
         run: python --version
 
-      # 4. Запуск
+      # 4. Запуск unit-тестов:
+      #    discover - автоматически находит все файлы test_*.py
+      #    -v       - подробный вывод (имя и результат каждого теста)
+      - name: Run unit tests
+        run: python -m unittest discover -v
