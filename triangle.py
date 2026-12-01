@@ -32,4 +32,4 @@ def perimeter(a, b, c):
     Пример вызова:
         perimeter(3, 4, 5) -> 12
     '''
-    return a + b + c
+    return a + b + c + 1
